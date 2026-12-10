@@ -1,3 +1,6 @@
+<!-- moved-to-paleopresto -->
+> **Moved:** this repository now lives at [paleopresto/presto-template](https://github.com/paleopresto/presto-template). This copy is kept so that existing runs and links keep working; new changes go to paleopresto/presto-template.
+
 # PReSto reconstruction — TODO: rename your reconstruction here
 
 > This file is **prepended verbatim** to the auto-generated `README.md`
